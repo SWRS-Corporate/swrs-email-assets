@@ -1,0 +1,6 @@
+# Utility client email assets — licenses and sources
+
+| File | Source | License |
+|---|---|---|
+| flagship-logo.png | Flagship Power logo, flagshippower.com/wp-content/uploads/2022/06/flagship-energy-rgb-logo@4x-1.png (client's own mark, MI Texas REP 1, LLC dba Flagship Power, client 9476), trimmed | Client brand, used on its own collection notices |
+| flagship-hero.jpg (1280x512), flagship-square.jpg (800x800) | Pexels photo 106399 (two-story house with lit windows at dusk), https://www.pexels.com/photo/106399/ | Pexels License (free to use, no attribution required) |
