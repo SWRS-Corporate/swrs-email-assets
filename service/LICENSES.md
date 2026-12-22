@@ -1,3 +1,7 @@
 # Client logos used in collection emails for that client, with permission of the client relationship
 - propertytaxprotest-logo.png: Property Tax Protest logo, from https://propertytaxprotest.com (client 9966)
 - propertytaxprotest-hero.jpg: Pexels photo 5178060 (https://www.pexels.com/photo/5178060/), Pexels License.
+- bosworth-logo.png: The Bosworth Company logo, from https://bosworthco.com (clients 10254, 10255)
+- bosworth-hero.jpg: The Bosworth Company's own site photo (https://bosworthco.com/wp-content/uploads/bosworth-service-hover-hvac.jpg), cropped 1280x512, used for the client's own collection emails.
+- alltech-logo.png: AllTech Plumbing, Heat, & Air logo, from https://www.alltechairconditioning.com (client 12505)
+- alltech-hero.jpg: Pexels photo 6471913 (https://www.pexels.com/photo/6471913/), Pexels License (free commercial use, no attribution required).
