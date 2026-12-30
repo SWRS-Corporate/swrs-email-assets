@@ -7,3 +7,6 @@
 
 - heritage-logo.png: Heritage Power LLC logo (client 7570), from https://www.heritagepower.com/wp-content/uploads/2018/01/hp-newlogo.png, 260x74, used to identify the creditor in its own collection emails.
 - unigas-hero.jpg (1280x512): Universal Natural Gas (UniGas, client 10429) own website hero photo, https://www.unigas-tx.com/images/hero-stove.webp, cropped and converted to JPG, used on the client's own collection emails.
+- apge-hero.jpg (1280x512): AP Gas & Electric (APG&E, client 7982) own website hero photo, https://www.apge.com/hs-fs/hubfs/Hero%20Image%201-1.webp, cropped, used on the client's own collection emails.
+- bkv-hero.jpg (1280x512): BKV Energy (client 9912) own website hero photo, https://bkvenergy.com/wp-content/uploads/2026/09/bkv-energy-best-electricity-company-2026-badges.webp, cropped to the family photo only (award badges left out), used on the client's own collection emails.
+- heritage-hero.jpg (1280x512): Heritage Power (client 7570) own website photo, https://www.heritagepower.com/wp-content/uploads/2017/06/117105.jpg (700x465 source, cropped and enlarged), used on the client's own collection emails.
