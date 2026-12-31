@@ -5,5 +5,5 @@
 - bosworth-hero.jpg: The Bosworth Company's own site photo (https://bosworthco.com/wp-content/uploads/bosworth-service-hover-hvac.jpg), cropped 1280x512, used for the client's own collection emails.
 - alltech-logo.png: AllTech Plumbing, Heat, & Air logo, from https://www.alltechairconditioning.com (client 12505)
 - alltech-hero.jpg: Pexels photo 6471913 (https://www.pexels.com/photo/6471913/), Pexels License (free commercial use, no attribution required).
-- north-logo.png: North (North American Bancard) logo, from https://www.north.com (client 4926)
+- north-logo-v2.png: North (North American Bancard) logo, from https://www.north.com (client 4926)
 - north-hero.jpg: Pexels photo 30243609 (https://www.pexels.com/photo/30243609/), Pexels License (free commercial use, no attribution required), cropped 1280x512.
