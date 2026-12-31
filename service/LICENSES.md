@@ -9,3 +9,4 @@
 - north-hero.jpg: Pexels photo 30243609 (https://www.pexels.com/photo/30243609/), Pexels License (free commercial use, no attribution required), cropped 1280x512.
 - north-hero-1b.jpg and north-hero-2.jpg to north-hero-7.jpg: Pexels photos 4921268, 5378972, 6816381, 3933649, 7679466, 34342744, 9565898 (https://www.pexels.com/photo/<id>/), Pexels License, cropped 1280x512. One per North email (client 4926).
 - north-hero-3c.jpg to north-hero-7c.jpg (replace north-hero-3 to -7): Pexels photos 6627894 (clinic desk), 12053027 (amusement park), 8541405 (farmers market), 38780313 (concert), 7820326 (hotel desk), Pexels License, cropped 1280x512.
+- north-hero-2d.jpg, -4d.jpg, -6d.jpg, -7d.jpg (replace -2, -4c, -6c, -7c): Pexels photos 7679466 (boutique counter), 5835277 (taxi), 8834117 (hair salon), 6816381 (restaurant table), Pexels License, cropped 1280x512. Rule: every North banner shows a card and a payment terminal in use.
