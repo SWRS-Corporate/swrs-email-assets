@@ -8,3 +8,4 @@
 - north-logo-v2.png: North (North American Bancard) logo, from https://www.north.com (client 4926)
 - north-hero.jpg: Pexels photo 30243609 (https://www.pexels.com/photo/30243609/), Pexels License (free commercial use, no attribution required), cropped 1280x512.
 - north-hero-1b.jpg and north-hero-2.jpg to north-hero-7.jpg: Pexels photos 4921268, 5378972, 6816381, 3933649, 7679466, 34342744, 9565898 (https://www.pexels.com/photo/<id>/), Pexels License, cropped 1280x512. One per North email (client 4926).
+- north-hero-3c.jpg to north-hero-7c.jpg (replace north-hero-3 to -7): Pexels photos 6627894 (clinic desk), 12053027 (amusement park), 8541405 (farmers market), 38780313 (concert), 7820326 (hotel desk), Pexels License, cropped 1280x512.
